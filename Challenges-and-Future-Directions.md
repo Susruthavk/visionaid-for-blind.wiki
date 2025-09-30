@@ -1,5 +1,3 @@
-Challenges and Future Directions
-
 The tutorial not only explains current systems but also outlines future possibilities.  
 
 Challenges today include crowded scenes, battery life, and cost.  
