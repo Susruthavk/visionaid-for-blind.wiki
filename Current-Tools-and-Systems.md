@@ -1,5 +1,3 @@
-Current Tools and Systems
-
 Survey of existing assistive technologies:  
 - Wearable cameras  
 - Smartphone apps  
